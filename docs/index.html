@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Hivez status</title>
-<meta name="description" content="Live status and 90-day uptime for The Hivez web app, API, voice and video calls, and website.">
+<meta name="description" content="Live status and 45-day uptime for The Hivez web app, API, voice and video calls, and website.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FBF6EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#090705" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16 2L28 9V23L16 30L4 23V9Z' fill='%23F6B900'/%3E%3Cpath d='M16 9.5L21.5 12.75V19.25L16 22.5L10.5 19.25V12.75Z' fill='%23090705'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="hivez-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
@@ -73,11 +73,9 @@
 
   .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 28px 0 20px; }
   .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .brand svg { width: 32px; height: 32px; flex: none; }
+  .brand img { width: 32px; height: 32px; flex: none; object-fit: contain; }
   .brand span { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
   .brand span em { font-style: normal; font-weight: 500; color: var(--muted); }
-  .brand .hex-outer { fill: var(--brand); }
-  .brand .hex-inner { fill: var(--brand-ink); }
   .top a { font-size: 14px; font-weight: 500; white-space: nowrap; }
 
   .banner {
@@ -129,7 +127,7 @@
 
   .bars {
     margin-top: 14px;
-    display: grid; grid-template-columns: repeat(90, minmax(0, 1fr)); gap: 1px;
+    display: grid; grid-template-columns: repeat(45, minmax(0, 1fr)); gap: 1px;
     height: 32px;
   }
   .bars i { display: block; background: var(--none); border-radius: 1.5px; min-width: 0; }
@@ -167,7 +165,7 @@
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <svg viewBox="0 0 32 32" role="img" aria-label="The Hivez"><path class="hex-outer" d="M16 2L28 9V23L16 30L4 23V9Z"/><path class="hex-inner" d="M16 9.5L21.5 12.75V19.25L16 22.5L10.5 19.25V12.75Z"/></svg>
+      <img src="hivez-mark.png" alt="" width="32" height="32">
       <span>The Hivez <em>status</em></span>
     </div>
     <a id="history-top" href="#" hidden>Incident history</a>
@@ -248,6 +246,17 @@
     return { s: 'up', title: 'All systems operational', sub: 'Everything is running normally.' };
   }
 
+  /** Days of history the bars show (cal.com shows 45). The checker keeps 90. */
+  var SHOWN_DAYS = 45;
+
+  /** Uptime over the shown days: the checker's figure, else the mean of the daily bars. */
+  function shownUptime(m, daily) {
+    if (m.uptime45d != null) return m.uptime45d;
+    var ups = daily.filter(function (d) { return d.up != null; }).map(function (d) { return d.up; });
+    if (!ups.length) return null;
+    return ups.reduce(function (a, b) { return a + b; }, 0) / ups.length;
+  }
+
   function monitorBlock(m) {
     var box = el('div', 'mon');
     var head = el('div', 'mhead');
@@ -257,11 +266,12 @@
     head.appendChild(pill);
     box.appendChild(head);
 
-    var daily = (m.daily || []).slice(-90);
+    var daily = (m.daily || []).slice(-SHOWN_DAYS);
+    var up = shownUptime(m, daily);
     var bars = el('div', 'bars');
     bars.setAttribute('role', 'img');
-    bars.setAttribute('aria-label', m.name + ' uptime over the last 90 days: ' + pct(m.uptime90d));
-    for (var i = daily.length; i < 90; i++) {
+    bars.setAttribute('aria-label', m.name + ' uptime over the last ' + SHOWN_DAYS + ' days: ' + pct(up));
+    for (var i = daily.length; i < SHOWN_DAYS; i++) {
       var pad = el('i', 'n');
       pad.title = 'No data';
       bars.appendChild(pad);
@@ -274,9 +284,9 @@
     box.appendChild(bars);
 
     var scale = el('div', 'scale');
-    scale.appendChild(el('span', null, '90 days ago'));
+    scale.appendChild(el('span', null, SHOWN_DAYS + ' days ago'));
     var mid = el('span');
-    mid.appendChild(el('b', null, pct(m.uptime90d)));
+    mid.appendChild(el('b', null, pct(up)));
     mid.appendChild(document.createTextNode(' uptime'));
     scale.appendChild(mid);
     scale.appendChild(el('span', null, 'Today'));

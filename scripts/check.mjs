@@ -754,6 +754,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
       tlsDaysLeft: host ? tlsByHost[host] : null,
       uptime24h: uptimePct(hist, evalAt - DAY, evalAt),
       uptime7d: uptimePct(hist, evalAt - 7 * DAY, evalAt),
+      uptime45d: uptimePct(hist, evalAt - 45 * DAY, evalAt), // what the page shows
       uptime90d: uptimePct(hist, evalAt - HISTORY_DAYS * DAY, evalAt),
       daily: dailyBuckets(hist, evalAt),
     };
