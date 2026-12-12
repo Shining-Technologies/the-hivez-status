@@ -55,10 +55,14 @@ Also added 2026-12-12: `admin` (admin.thehivez.com), `help` (help.thehivez.com) 
 ### Running every 5 minutes
 
 GitHub delays `schedule` runs on busy days, sometimes by hours (in December 2026 runs were 6 to 10 hours apart).
-The workflow also has `workflow_dispatch`, so an outside scheduler (cron-job.org) starts it every 5 minutes by calling
-`POST https://api.github.com/repos/Shining-Technologies/the-hivez-status/actions/workflows/check.yml/dispatches`
-with body `{"ref":"main"}` and a fine-grained token limited to this repo with **Actions: read and write**. The
-`concurrency` group stops two runs overlapping, and the GitHub `schedule` stays as a backup.
+So one workflow run loops: it checks every 5 minutes for about 5.5 hours, committing only when a state changes, an
+incident is touched or on the hourly checkpoint, then starts the next run itself through `workflow_dispatch` (a
+`GITHUB_TOKEN` is allowed to start those; that is why the workflow has `actions: write`). The `concurrency` group keeps
+one run at a time, and the `schedule` stays as a backup that restarts the loop if a run dies. The repo is public, so
+the Actions minutes are free. No outside scheduler is used.
+
+A change to `monitors.json` or the checker is picked up by the next run. To apply it at once, cancel the running
+`check` run in the Actions tab; the queued one starts from the new tip.
 
 ## How alerts work
 
