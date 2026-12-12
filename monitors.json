@@ -4,7 +4,11 @@
     "name": "Web app",
     "group": "App",
     "url": "https://app.thehivez.com/",
-    "expect": { "status": [200] },
+    "expect": {
+      "status": [
+        200
+      ]
+    },
     "timeoutMs": 15000
   },
   {
@@ -12,7 +16,45 @@
     "name": "API",
     "group": "App",
     "url": "https://app.thehivez.com/api/health",
-    "expect": { "status": [200], "jsonStatusIn": ["ok"] },
+    "expect": {
+      "status": [
+        200
+      ],
+      "jsonStatusIn": [
+        "ok"
+      ]
+    },
+    "timeoutMs": 15000
+  },
+  {
+    "id": "api-deep",
+    "name": "API dependencies",
+    "group": "App",
+    "url": "https://app.thehivez.com/api/health/deep",
+    "expect": {
+      "status": [
+        200
+      ],
+      "jsonStatusIn": [
+        "ok",
+        "degraded"
+      ]
+    },
+    "degradedJsonStatusIn": [
+      "degraded"
+    ],
+    "timeoutMs": 20000
+  },
+  {
+    "id": "admin",
+    "name": "Admin panel",
+    "group": "App",
+    "url": "https://admin.thehivez.com/",
+    "expect": {
+      "status": [
+        200
+      ]
+    },
     "timeoutMs": 15000
   },
   {
@@ -20,14 +62,45 @@
     "name": "Voice & video (LiveKit signaling)",
     "group": "Calls",
     "url": "https://app.thehivez.com/rtc/validate",
-    "expect": { "status": [401], "bodyIncludes": "no permissions" },
+    "expect": {
+      "status": [
+        401
+      ],
+      "bodyIncludes": "no permissions"
+    },
     "timeoutMs": 15000
   },
   {
     "id": "website",
     "name": "Website",
     "url": "https://thehivez.com/",
-    "expect": { "status": [200] },
+    "expect": {
+      "status": [
+        200
+      ]
+    },
+    "timeoutMs": 15000
+  },
+  {
+    "id": "help",
+    "name": "Help centre",
+    "url": "https://help.thehivez.com/",
+    "expect": {
+      "status": [
+        200
+      ]
+    },
+    "timeoutMs": 15000
+  },
+  {
+    "id": "downloads",
+    "name": "App downloads",
+    "url": "https://downloads.thehivez.com/desktop/version.json",
+    "expect": {
+      "status": [
+        200
+      ]
+    },
     "timeoutMs": 15000
   }
 ]

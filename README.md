@@ -29,9 +29,9 @@ A monitor is **down** on timeout, network error, wrong HTTP status, missing body
 Before declaring down, a failing check is retried twice, 10 seconds apart, and the best of the three attempts wins, so a
 single dropped request does not flap. TLS certificate expiry is checked for every HTTPS hostname.
 
-### Planned: `api-deep` (do not add yet)
+### `api-deep`: the server's dependencies
 
-A fifth monitor is planned for the server's deep health endpoint. **It is not in `monitors.json` on purpose.**
+Live since 2026-12-12. It reads the server's deep health endpoint:
 
 ```json
 {
@@ -49,9 +49,16 @@ The response is `{ "status": "ok" | "degraded" | "unhealthy", "checks": { "datab
 and the endpoint returns 503 only when the database is down. `degraded` (for example Redis or LiveKit failing) shows as an
 amber "Degraded" state with the failing check names in the incident, and `unhealthy` / 503 is Down.
 
-That endpoint is being added to the server separately. **Only add this entry to `monitors.json` after the server change is
-deployed to production.** Before that the URL returns a 404, the first run would see a failing monitor and open a false
-"down" incident (and fire the webhook).
+Also added 2026-12-12: `admin` (admin.thehivez.com), `help` (help.thehivez.com) and `downloads`
+(downloads.thehivez.com/desktop/version.json), each up on HTTP 200.
+
+### Running every 5 minutes
+
+GitHub delays `schedule` runs on busy days, sometimes by hours (in December 2026 runs were 6 to 10 hours apart).
+The workflow also has `workflow_dispatch`, so an outside scheduler (cron-job.org) starts it every 5 minutes by calling
+`POST https://api.github.com/repos/Shining-Technologies/the-hivez-status/actions/workflows/check.yml/dispatches`
+with body `{"ref":"main"}` and a fine-grained token limited to this repo with **Actions: read and write**. The
+`concurrency` group stops two runs overlapping, and the GitHub `schedule` stays as a backup.
 
 ## How alerts work
 
@@ -64,7 +71,7 @@ For each monitor the workflow keeps at most one open issue per kind, labelled `i
   comment instead of opening a new one. Only issues the monitor closed itself are reopened (the last comment is its "Recovered after"
   comment and no person closed it); an issue a human closed is left alone and a new one is opened. The webhook always posts the alert
   after a recovery notice, and only throttles a repeated alert within 30 minutes.
-- Degraded alerts only appear once the planned `api-deep` monitor (below) is added: none of the current four monitors sets `degradedJsonStatusIn`, so today a monitor is either up or down.
+- Degraded alerts come from the `api-deep` monitor, the only one that sets `degradedJsonStatusIn`; the others are either up or down.
 - Recovers: a "Recovered after ..." comment and the issue is closed.
 - TLS certificate under 14 days: one `tls` issue per host ("🔒 TLS certificate for host expires in N days"), closed once renewed.
 
