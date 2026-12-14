@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:37:15.787Z",
+  "generatedAt": "2026-12-14T01:42:16.790Z",
   "repo": "Shining-Technologies/the-hivez-status",
   "monitors": [
     {
@@ -9,15 +9,15 @@
       "url": "https://app.thehivez.com/",
       "state": "down",
       "since": "2026-12-14T00:36:18.531Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 10517,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 10518,
       "lastHttp": null,
       "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: app.thehivez.com:443, timeout: 10000ms)",
       "tlsDaysLeft": null,
-      "uptime24h": 95.486,
-      "uptime7d": 91.249,
-      "uptime45d": 98.6,
-      "uptime90d": 96.563,
+      "uptime24h": 95.138,
+      "uptime7d": 91.147,
+      "uptime45d": 98.583,
+      "uptime90d": 96.552,
       "daily": [
         { "date": "2026-09-16", "up": null },
         { "date": "2026-09-17", "up": null },
@@ -108,9 +108,9 @@
         { "date": "2026-12-11", "up": 100 },
         { "date": "2026-12-12", "up": 71.1 },
         { "date": "2026-12-13", "up": 100 },
-        { "date": "2026-12-14", "up": 35.839 }
+        { "date": "2026-12-14", "up": 34.152 }
       ],
-      "lastCommentAt": "2026-12-14T00:36:18.531Z"
+      "lastCommentAt": "2026-12-14T01:41:18.997Z"
     },
     {
       "id": "api",
@@ -119,15 +119,15 @@
       "url": "https://app.thehivez.com/api/health",
       "state": "down",
       "since": "2026-12-14T00:36:18.531Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 10494,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 10495,
       "lastHttp": null,
       "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: app.thehivez.com:443, timeout: 10000ms)",
       "tlsDaysLeft": null,
-      "uptime24h": 95.486,
-      "uptime7d": 91.249,
-      "uptime45d": 98.6,
-      "uptime90d": 96.563,
+      "uptime24h": 95.138,
+      "uptime7d": 91.147,
+      "uptime45d": 98.583,
+      "uptime90d": 96.552,
       "daily": [
         { "date": "2026-09-16", "up": null },
         { "date": "2026-09-17", "up": null },
@@ -218,9 +218,9 @@
         { "date": "2026-12-11", "up": 100 },
         { "date": "2026-12-12", "up": 71.1 },
         { "date": "2026-12-13", "up": 100 },
-        { "date": "2026-12-14", "up": 35.839 }
+        { "date": "2026-12-14", "up": 34.152 }
       ],
-      "lastCommentAt": "2026-12-14T00:36:18.531Z"
+      "lastCommentAt": "2026-12-14T01:41:18.997Z"
     },
     {
       "id": "api-deep",
@@ -229,15 +229,15 @@
       "url": "https://app.thehivez.com/api/health/deep",
       "state": "down",
       "since": "2026-12-14T00:36:18.531Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 10493,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 10494,
       "lastHttp": null,
       "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: app.thehivez.com:443, timeout: 10000ms)",
       "tlsDaysLeft": null,
-      "uptime24h": 95.486,
-      "uptime7d": 85.349,
-      "uptime45d": 85.349,
-      "uptime90d": 85.349,
+      "uptime24h": 95.138,
+      "uptime7d": 85.19,
+      "uptime45d": 85.19,
+      "uptime90d": 85.19,
       "daily": [
         { "date": "2026-09-16", "up": null },
         { "date": "2026-09-17", "up": null },
@@ -328,9 +328,9 @@
         { "date": "2026-12-11", "up": null },
         { "date": "2026-12-12", "up": 71.1 },
         { "date": "2026-12-13", "up": 100 },
-        { "date": "2026-12-14", "up": 35.839 }
+        { "date": "2026-12-14", "up": 34.152 }
       ],
-      "lastCommentAt": "2026-12-14T00:36:18.531Z"
+      "lastCommentAt": "2026-12-14T01:41:18.997Z"
     },
     {
       "id": "admin",
@@ -339,8 +339,8 @@
       "url": "https://admin.thehivez.com/",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 268,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 291,
       "lastHttp": 200,
       "tlsDaysLeft": 171,
       "uptime24h": 100,
@@ -447,15 +447,15 @@
       "url": "https://app.thehivez.com/rtc/validate",
       "state": "down",
       "since": "2026-12-14T00:36:18.531Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 10492,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 10493,
       "lastHttp": null,
       "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: app.thehivez.com:443, timeout: 10000ms)",
       "tlsDaysLeft": null,
-      "uptime24h": 95.486,
-      "uptime7d": 91.249,
-      "uptime45d": 98.6,
-      "uptime90d": 96.563,
+      "uptime24h": 95.138,
+      "uptime7d": 91.147,
+      "uptime45d": 98.583,
+      "uptime90d": 96.552,
       "daily": [
         { "date": "2026-09-16", "up": null },
         { "date": "2026-09-17", "up": null },
@@ -546,9 +546,9 @@
         { "date": "2026-12-11", "up": 100 },
         { "date": "2026-12-12", "up": 71.1 },
         { "date": "2026-12-13", "up": 100 },
-        { "date": "2026-12-14", "up": 35.839 }
+        { "date": "2026-12-14", "up": 34.152 }
       ],
-      "lastCommentAt": "2026-12-14T00:36:18.531Z"
+      "lastCommentAt": "2026-12-14T01:41:18.997Z"
     },
     {
       "id": "website",
@@ -556,8 +556,8 @@
       "url": "https://thehivez.com/",
       "state": "up",
       "since": "2026-10-29T08:46:40.498Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 70,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 64,
       "lastHttp": 200,
       "tlsDaysLeft": 170,
       "uptime24h": 100,
@@ -663,8 +663,8 @@
       "url": "https://help.thehivez.com/",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 58,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 64,
       "lastHttp": 200,
       "tlsDaysLeft": 195,
       "uptime24h": 100,
@@ -770,8 +770,8 @@
       "url": "https://downloads.thehivez.com/desktop/version.json",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-14T01:36:18.611Z",
-      "lastMs": 64,
+      "lastCheck": "2026-12-14T01:41:18.997Z",
+      "lastMs": 715,
       "lastHttp": 200,
       "tlsDaysLeft": 176,
       "uptime24h": 100,
