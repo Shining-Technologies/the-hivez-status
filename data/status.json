@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:50:37.140Z",
+  "generatedAt": "2026-12-17T21:50:31.608Z",
   "repo": "Shining-Technologies/the-hivez-status",
   "monitors": [
     {
@@ -9,14 +9,14 @@
       "url": "https://app.thehivez.com/",
       "state": "up",
       "since": "2026-12-17T20:50:25.467Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 794,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 787,
       "lastHttp": 200,
       "tlsDaysLeft": 77,
       "uptime24h": 32.038,
-      "uptime7d": 80.82,
+      "uptime7d": 80.954,
       "uptime45d": 94.606,
-      "uptime90d": 94.51,
+      "uptime90d": 94.516,
       "daily": [
         { "date": "2026-09-19", "up": null },
         { "date": "2026-09-20", "up": null },
@@ -107,7 +107,7 @@
         { "date": "2026-12-14", "up": 77.34 },
         { "date": "2026-12-15", "up": 100 },
         { "date": "2026-12-16", "up": 96.274 },
-        { "date": "2026-12-17", "up": 26.32 }
+        { "date": "2026-12-17", "up": 29.68 }
       ]
     },
     {
@@ -117,14 +117,14 @@
       "url": "https://app.thehivez.com/api/health",
       "state": "up",
       "since": "2026-12-17T20:50:25.467Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 757,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 746,
       "lastHttp": 200,
       "tlsDaysLeft": 77,
       "uptime24h": 32.038,
-      "uptime7d": 80.82,
+      "uptime7d": 80.954,
       "uptime45d": 94.606,
-      "uptime90d": 94.51,
+      "uptime90d": 94.516,
       "daily": [
         { "date": "2026-09-19", "up": null },
         { "date": "2026-09-20", "up": null },
@@ -215,7 +215,7 @@
         { "date": "2026-12-14", "up": 77.34 },
         { "date": "2026-12-15", "up": 100 },
         { "date": "2026-12-16", "up": 96.274 },
-        { "date": "2026-12-17", "up": 26.32 }
+        { "date": "2026-12-17", "up": 29.68 }
       ]
     },
     {
@@ -225,14 +225,14 @@
       "url": "https://app.thehivez.com/api/health/deep",
       "state": "up",
       "since": "2026-12-17T20:50:25.467Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 787,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 780,
       "lastHttp": 200,
       "tlsDaysLeft": 77,
       "uptime24h": 32.038,
-      "uptime7d": 79.972,
-      "uptime45d": 79.972,
-      "uptime90d": 79.972,
+      "uptime7d": 80.118,
+      "uptime45d": 80.118,
+      "uptime90d": 80.118,
       "daily": [
         { "date": "2026-09-19", "up": null },
         { "date": "2026-09-20", "up": null },
@@ -323,7 +323,7 @@
         { "date": "2026-12-14", "up": 77.34 },
         { "date": "2026-12-15", "up": 100 },
         { "date": "2026-12-16", "up": 96.274 },
-        { "date": "2026-12-17", "up": 26.32 }
+        { "date": "2026-12-17", "up": 29.68 }
       ]
     },
     {
@@ -333,8 +333,8 @@
       "url": "https://admin.thehivez.com/",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 373,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 434,
       "lastHttp": 200,
       "tlsDaysLeft": 167,
       "uptime24h": 100,
@@ -441,14 +441,14 @@
       "url": "https://app.thehivez.com/rtc/validate",
       "state": "up",
       "since": "2026-12-17T20:50:25.467Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 793,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 801,
       "lastHttp": 401,
       "tlsDaysLeft": 77,
       "uptime24h": 32.038,
-      "uptime7d": 80.82,
+      "uptime7d": 80.954,
       "uptime45d": 94.606,
-      "uptime90d": 94.51,
+      "uptime90d": 94.516,
       "daily": [
         { "date": "2026-09-19", "up": null },
         { "date": "2026-09-20", "up": null },
@@ -539,7 +539,7 @@
         { "date": "2026-12-14", "up": 77.34 },
         { "date": "2026-12-15", "up": 100 },
         { "date": "2026-12-16", "up": 96.274 },
-        { "date": "2026-12-17", "up": 26.32 }
+        { "date": "2026-12-17", "up": 29.68 }
       ]
     },
     {
@@ -548,14 +548,14 @@
       "url": "https://thehivez.com/",
       "state": "up",
       "since": "2026-10-29T08:46:40.498Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 832,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 191,
       "lastHttp": 200,
       "tlsDaysLeft": 167,
       "uptime24h": 100,
       "uptime7d": 100,
       "uptime45d": 100,
-      "uptime90d": 97.694,
+      "uptime90d": 97.696,
       "daily": [
         { "date": "2026-09-19", "up": null },
         { "date": "2026-09-20", "up": null },
@@ -655,8 +655,8 @@
       "url": "https://help.thehivez.com/",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 200,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 271,
       "lastHttp": 200,
       "tlsDaysLeft": 191,
       "uptime24h": 100,
@@ -762,8 +762,8 @@
       "url": "https://downloads.thehivez.com/desktop/version.json",
       "state": "up",
       "since": "2026-12-12T05:11:25.410Z",
-      "lastCheck": "2026-12-17T20:50:25.467Z",
-      "lastMs": 1054,
+      "lastCheck": "2026-12-17T21:50:25.173Z",
+      "lastMs": 977,
       "lastHttp": 200,
       "tlsDaysLeft": 172,
       "uptime24h": 100,
